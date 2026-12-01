@@ -4,6 +4,8 @@ GO
 USE AI_FreelancingDB;
 GO
 
+-- Freelancer Table Creation
+
 CREATE TABLE Freelancer(
 FreelancerID INT PRIMARY KEY IDENTITY(245,1),
 FullName NVARCHAR(100) NOT NULL,
@@ -15,6 +17,7 @@ JoinDate DATE NOT NULL DEFAULT GETDATE(),
 AccountStatus NVARCHAR(20) NOT NULL DEFAULT'active'
 );
 
+-- Client Table Creation
 
 CREATE TABLE Client(
 ClientID INT PRIMARY KEY IDENTITY(345,1),
@@ -27,12 +30,16 @@ JoinDate DATE NOT NULL DEFAULT GETDATE(),
 AccountStatus NVARCHAR(20) NOT NULL DEFAULT'active'
 );
 
+-- AISkill Table Creation
+
 CREATE TABLE AISkill(
 SkillID INT PRIMARY KEY IDENTITY(402,1),
 SkillName NVARCHAR(100) UNIQUE NOT NULL,
 SkillCategory NVARCHAR(100) NOT NULL,
 Description NVARCHAR(300) NOT NULL
 );
+
+-- FreelancerSkill Table Creation
 
 CREATE TABLE FreelancerSkill(
 FreelancerSkillID INT PRIMARY KEY IDENTITY(205,1),
@@ -50,6 +57,8 @@ UNIQUE (FreelancerID, SkillID),
 CHECK (ExperienceYears >= 0)
 );
 
+-- AIService Table Creation
+
 CREATE TABLE AIService(
 ServiceID INT PRIMARY KEY IDENTITY(300,1),
 ServiceName NVARCHAR(100) UNIQUE NOT NULL,
@@ -57,6 +66,8 @@ Description NVARCHAR(300) NOT NULL,
 ServiceCategory NVARCHAR(100) NOT NULL
 
 );
+
+-- FreelancerService Table Creation
 
 CREATE TABLE FreelancerService(
 FreelancerServiceID INT PRIMARY KEY IDENTITY(120,1),
@@ -72,6 +83,8 @@ REFERENCES AIService(ServiceID),
 UNIQUE (FreelancerID, ServiceID),
 CHECK (StartingPrice >= 0)
 );
+
+-- Project Table Creation
 
 CREATE TABLE Project(
 ProjectID INT PRIMARY KEY IDENTITY(120,1),
@@ -93,6 +106,8 @@ CHECK (Budget >= 0),
 CHECK (Deadline >= PostedDate)
 );
 
+-- ProjectRequirement Table Creation
+
 CREATE TABLE ProjectRequirement(
 RequirementID INT PRIMARY KEY IDENTITY(140,1),
 ProjectID INT NOT NULL,
@@ -106,6 +121,8 @@ FOREIGN KEY (SkillID)
 REFERENCES AISkill(SkillID),
 CHECK (RequiredLevel IN ('Beginner', 'Intermediate', 'Advanced', 'Expert'))
 );
+
+-- Proposal Table Creation
 
 CREATE TABLE Proposal(
 ProposalID INT PRIMARY KEY IDENTITY(120,1),
@@ -126,6 +143,8 @@ CHECK (ProposedAmount > 0),
 CHECK (EstimatedDays > 0)
 );
 
+-- Assignment Table Creation
+
 CREATE TABLE Assignment(
 AssignmentID INT PRIMARY KEY IDENTITY(120,1),
 ProposalID INT NOT NULL UNIQUE,
@@ -135,6 +154,8 @@ AssignmentStatus NVARCHAR(20) NOT NULL,
 FOREIGN KEY (ProposalID)
 REFERENCES Proposal(ProposalID)
 );
+
+-- Payment Table Creation
 
 CREATE TABLE Payment(
 PaymentID INT PRIMARY KEY IDENTITY(225,1),
@@ -148,6 +169,8 @@ TransactionReference NVARCHAR(100),
 FOREIGN KEY (AssignmentID)
 REFERENCES Assignment(AssignmentID)
 );
+
+-- Review Table Creation
 
 CREATE TABLE Review(
 ReviewID INT PRIMARY KEY IDENTITY(148,1),
