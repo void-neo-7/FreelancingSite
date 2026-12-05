@@ -103,7 +103,7 @@ REFERENCES Client(ClientID),
 FOREIGN KEY (ServiceID)
 REFERENCES AIService(ServiceID),
 CHECK (Budget >= 0),
-CHECK (Deadline >= PostedDate)
+CHECK (Deadline >= PostedDate),
 CHECK (ProjectStatus IN ('Open', 'In Progress', 'Completed', 'Cancelled'))
 );
 
@@ -141,7 +141,7 @@ REFERENCES Project(ProjectID),
 FOREIGN KEY (FreelancerID)
 REFERENCES Freelancer(FreelancerID),
 CHECK (ProposedAmount > 0),
-CHECK (EstimatedDays > 0)
+CHECK (EstimatedDays > 0),
 CHECK (ProposalStatus IN ('Pending', 'Accepted', 'Rejected', 'Withdrawn'))
 );
 
@@ -154,7 +154,7 @@ AssignedDate DATE NOT NULL,
 AssignmentStatus NVARCHAR(20) NOT NULL,
 
 FOREIGN KEY (ProposalID)
-REFERENCES Proposal(ProposalID)
+REFERENCES Proposal(ProposalID),
 CHECK (AssignmentStatus IN ('In Progress', 'Completed', 'Cancelled'))
 );
 
@@ -170,7 +170,7 @@ PaymentStatus NVARCHAR(20) NOT NULL,
 TransactionReference NVARCHAR(100),
 
 FOREIGN KEY (AssignmentID)
-REFERENCES Assignment(AssignmentID)
+REFERENCES Assignment(AssignmentID),
 CHECK (Amount >= 0),
 CHECK (PaymentStatus IN ('Pending', 'Paid', 'Failed', 'Refunded'))
 );
