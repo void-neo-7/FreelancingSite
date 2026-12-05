@@ -1,8 +1,8 @@
 USE AI_FreelancingDB;
 GO
 
---Freelancer Table Data Insertion
-  
+-- Freelancer Table Data Insertion
+
 INSERT INTO Freelancer
 (FullName, Email, Phone, Location, Bio)
 VALUES
@@ -17,7 +17,8 @@ VALUES
 ('Mineth Jayawardena', 'mineth.jayawardena@gmail.com', '0718901234', 'Gampaha', 'Machine learning engineer specialising in predictive analytics'),
 ('Akeel Fawzan', 'akeel.fawzan@gmail.com', '0758012345', 'Dehiwala', 'AI solutions developer specialising in business automation');
 
---Client Table Data Insertion
+
+-- Client Table Data Insertion
 
 INSERT INTO Client
 (ClientName, Email, Phone, OrganizationName, Location)
@@ -33,7 +34,8 @@ VALUES
 ('Pasindu Wickramasinghe', 'pasindu.wickramasinghe@gmail.com', '0719901234', 'OceanView Travels', 'Galle'),
 ('Harini Senanayake', 'harini.senanayake@gmail.com', '0759012345', 'EduSmart Academy', 'Gampaha');
 
---AISkill Table Data Insertion
+
+-- AISkill Table Data Insertion
 
 INSERT INTO AISkill
 (SkillName, SkillCategory, Description)
@@ -49,7 +51,8 @@ VALUES
 ('Speech Recognition', 'AI Development', 'Converting spoken language into text'),
 ('AI Model Deployment', 'MLOps', 'Deploying and maintaining trained AI models');
 
---AIService Table Data Insertion
+
+-- AIService Table Data Insertion
 
 INSERT INTO AIService
 (ServiceName, Description, ServiceCategory)
@@ -65,164 +68,169 @@ VALUES
 ('AI Model Training', 'Training machine learning models using custom datasets', 'Machine Learning'),
 ('AI Website Integration', 'Integrating AI features into existing websites and applications', 'AI Development');
 
---FreelancerSkill Table Data Insertion
+
+-- FreelancerSkill Table Data Insertion
 
 INSERT INTO FreelancerSkill
 (FreelancerID, SkillID, ExperienceYears)
 VALUES
-(1, 1, 2.5),
-(1, 5, 1.5),
-(2, 1, 3.0),
-(2, 8, 2.0),
-(3, 3, 2.5),
-(3, 7, 2.0),
-(4, 4, 3.5),
-(4, 2, 2.0),
-(5, 5, 3.0),
-(5, 1, 1.5),
-(6, 8, 2.5),
-(6, 6, 1.5),
-(7, 2, 3.0),
-(7, 10, 2.0),
-(8, 7, 3.5),
-(8, 3, 2.5),
-(9, 1, 2.0),
-(9, 9, 1.5),
-(10, 6, 2.5),
-(10, 8, 2.0);
+(245, 402, 2.5),
+(245, 406, 1.5),
+(246, 402, 3.0),
+(246, 409, 2.0),
+(247, 404, 2.5),
+(247, 408, 2.0),
+(248, 405, 3.5),
+(248, 403, 2.0),
+(249, 406, 3.0),
+(249, 402, 1.5),
+(250, 409, 2.5),
+(250, 407, 1.5),
+(251, 403, 3.0),
+(251, 411, 2.0),
+(252, 408, 3.5),
+(252, 404, 2.5),
+(253, 402, 2.0),
+(253, 410, 1.5),
+(254, 407, 2.5),
+(254, 409, 2.0);
 
---FreelancerService Table Data Insertion
+
+-- FreelancerService Table Data Insertion
 
 INSERT INTO FreelancerService
 (FreelancerID, ServiceID, StartingPrice)
 VALUES
-(1, 2, 45000.00),
-(1, 9, 60000.00),
-(2, 5, 35000.00),
-(2, 8, 40000.00),
-(3, 1, 50000.00),
-(3, 6, 30000.00),
-(4, 3, 65000.00),
-(4, 9, 55000.00),
-(5, 2, 40000.00),
-(5, 8, 45000.00),
-(6, 5, 30000.00),
-(6, 4, 50000.00),
-(7, 9, 70000.00),
-(7, 3, 60000.00),
-(8, 1, 45000.00),
-(8, 7, 35000.00),
-(9, 2, 50000.00),
-(9, 8, 42000.00),
-(10, 4, 55000.00),
-(10, 5, 38000.00);
+(245, 301, 45000.00),
+(245, 308, 60000.00),
+(246, 304, 35000.00),
+(246, 307, 40000.00),
+(247, 300, 50000.00),
+(247, 305, 30000.00),
+(248, 302, 65000.00),
+(248, 308, 55000.00),
+(249, 301, 40000.00),
+(249, 307, 45000.00),
+(250, 304, 30000.00),
+(250, 303, 50000.00),
+(251, 308, 70000.00),
+(251, 302, 60000.00),
+(252, 300, 45000.00),
+(252, 306, 35000.00),
+(253, 301, 50000.00),
+(253, 307, 42000.00),
+(254, 303, 55000.00),
+(254, 304, 38000.00);
 
---Project Table Data Insertion
+
+-- Project Table Data Insertion
 
 INSERT INTO Project
 (ClientID, ServiceID, ProjectTitle, ProjectDescription, Budget, PostedDate, Deadline, ProjectStatus)
 VALUES
-(1, 2, 'Sales Forecasting System', 'Develop an AI system to predict monthly sales for a local retail business', 120000.00, '2026-11-01', '2026-12-20', 'open'),
-(2, 1, 'University Enquiry Chatbot', 'Create a chatbot to answer student questions about courses and admissions', 85000.00, '2026-11-03', '2026-12-15', 'open'),
-(3, 3, 'Product Image Recognition', 'Build a system that identifies products from uploaded images', 150000.00, '2026-11-05', '2027-01-10', 'open'),
-(4, 5, 'Invoice Processing Automation', 'Automate invoice data extraction and processing for a small business', 95000.00, '2026-11-07', '2026-12-25', 'open'),
-(5, 6, 'Customer Feedback Analysis', 'Analyse customer reviews and identify positive and negative feedback', 75000.00, '2026-11-09', '2026-12-18', 'open'),
-(6, 7, 'Sinhala Speech Recognition', 'Develop a basic speech recognition system that supports Sinhala language', 180000.00, '2026-11-11', '2027-01-20', 'open'),
-(7, 8, 'Online Shopping Recommendations', 'Create a recommendation system for an online shopping platform', 130000.00, '2026-11-13', '2027-01-05', 'open'),
-(8, 4, 'Social Media Content Assistant', 'Develop an AI tool to generate content ideas for a property business', 90000.00, '2026-11-15', '2026-12-30', 'open'),
-(9, 9, 'Employee Performance Prediction', 'Build a machine learning model to analyse employee performance data', 160000.00, '2026-11-17', '2027-01-15', 'open'),
-(10, 10, 'AI Travel Website Integration', 'Integrate an AI assistant into a travel booking website', 110000.00, '2026-11-19', '2027-01-02', 'open');
+(345, 301, 'Sales Forecasting System', 'Develop an AI system to predict monthly sales for a local retail business', 120000.00, '2026-11-01', '2026-12-20', 'Completed'),
+(346, 300, 'University Enquiry Chatbot', 'Create a chatbot to answer student questions about courses and admissions', 85000.00, '2026-11-03', '2026-12-15', 'Completed'),
+(347, 302, 'Product Image Recognition', 'Build a system that identifies products from uploaded images', 150000.00, '2026-11-05', '2027-01-10', 'Completed'),
+(348, 304, 'Invoice Processing Automation', 'Automate invoice data extraction and processing for a small business', 95000.00, '2026-11-07', '2026-12-25', 'Completed'),
+(349, 305, 'Customer Feedback Analysis', 'Analyse customer reviews and identify positive and negative feedback', 75000.00, '2026-11-09', '2026-12-18', 'Completed'),
+(350, 306, 'Sinhala Speech Recognition', 'Develop a basic speech recognition system that supports Sinhala language', 180000.00, '2026-11-11', '2027-01-20', 'Completed'),
+(351, 307, 'Online Shopping Recommendations', 'Create a recommendation system for an online shopping platform', 130000.00, '2026-11-13', '2027-01-05', 'Completed'),
+(352, 303, 'Social Media Content Assistant', 'Develop an AI tool to generate content ideas for a property business', 90000.00, '2026-11-15', '2026-12-30', 'Completed'),
+(353, 308, 'Employee Performance Prediction', 'Build a machine learning model to analyse employee performance data', 160000.00, '2026-11-17', '2027-01-15', 'Completed'),
+(354, 309, 'AI Travel Website Integration', 'Integrate an AI assistant into a travel booking website', 110000.00, '2026-11-19', '2027-01-02', 'Completed');
 
---ProjectRequirement Table Data Insertion
+
+-- ProjectRequirement Table Data Insertion
 
 INSERT INTO ProjectRequirement
 (ProjectID, SkillID, RequiredLevel)
 VALUES
-(1, 1, 'Advanced'),
-(1, 5, 'Intermediate'),
-(2, 3, 'Advanced'),
-(2, 7, 'Intermediate'),
-(3, 4, 'Advanced'),
-(3, 2, 'Intermediate'),
-(4, 8, 'Advanced'),
-(4, 1, 'Intermediate'),
-(5, 5, 'Advanced'),
-(5, 3, 'Intermediate'),
-(6, 9, 'Advanced'),
-(6, 3, 'Intermediate'),
-(7, 1, 'Advanced'),
-(7, 10, 'Intermediate'),
-(8, 6, 'Advanced'),
-(8, 7, 'Intermediate'),
-(9, 1, 'Advanced'),
-(9, 2, 'Advanced'),
-(10, 10, 'Advanced'),
-(10, 7, 'Intermediate');
+(120, 402, 'Advanced'),
+(120, 406, 'Intermediate'),
+(121, 404, 'Advanced'),
+(121, 408, 'Intermediate'),
+(122, 405, 'Advanced'),
+(122, 403, 'Intermediate'),
+(123, 409, 'Advanced'),
+(123, 402, 'Intermediate'),
+(124, 406, 'Advanced'),
+(124, 404, 'Intermediate'),
+(125, 410, 'Advanced'),
+(125, 404, 'Intermediate'),
+(126, 402, 'Advanced'),
+(126, 411, 'Intermediate'),
+(127, 407, 'Advanced'),
+(127, 408, 'Intermediate'),
+(128, 402, 'Advanced'),
+(128, 403, 'Advanced'),
+(129, 411, 'Advanced'),
+(129, 408, 'Intermediate');
 
---Proposal Table Data Insertion
+
+-- Proposal Table Data Insertion
 
 INSERT INTO Proposal
 (ProjectID, FreelancerID, ProposedAmount, EstimatedDays, ProposalMessage, SubmissionDate, ProposalStatus)
 VALUES
-(1, 1, 100000.00, 20, 'I can develop a reliable sales forecasting model using Python and historical sales data.', '2026-11-05', 'Accepted'),
-(2, 3, 70000.00, 15, 'I can build a chatbot that answers common student questions and provides course information.', '2026-11-07', 'Accepted'),
-(3, 4, 125000.00, 25, 'I can develop an image recognition solution using computer vision techniques.', '2026-11-09', 'Accepted'),
-(4, 6, 80000.00, 18, 'I can automate invoice processing and reduce manual data entry for your business.', '2026-11-11', 'Accepted'),
-(5, 5, 65000.00, 12, 'I can analyse customer feedback and provide useful sentiment analysis reports.', '2026-11-13', 'Accepted'),
-(6, 7, 150000.00, 30, 'I can develop a Sinhala speech recognition system using machine learning techniques.', '2026-11-15', 'Accepted'),
-(7, 2, 110000.00, 22, 'I can create a personalised recommendation system for your online shopping platform.', '2026-11-17', 'Accepted'),
-(8, 8, 75000.00, 14, 'I can integrate an AI content generation assistant into your business workflow.', '2026-11-19', 'Accepted'),
-(9, 9, 135000.00, 28, 'I can train a machine learning model to analyse employee performance data.', '2026-11-21', 'Accepted'),
-(10, 10, 95000.00, 20, 'I can integrate an AI assistant into your travel booking website.', '2026-11-23', 'Accepted');
+(120, 245, 100000.00, 20, 'I can develop a reliable sales forecasting model using Python and historical sales data.', '2026-11-05', 'Accepted'),
+(121, 247, 70000.00, 15, 'I can build a chatbot that answers common student questions and provides course information.', '2026-11-07', 'Accepted'),
+(122, 248, 125000.00, 25, 'I can develop an image recognition solution using computer vision techniques.', '2026-11-09', 'Accepted'),
+(123, 250, 80000.00, 18, 'I can automate invoice processing and reduce manual data entry for your business.', '2026-11-11', 'Accepted'),
+(124, 249, 65000.00, 12, 'I can analyse customer feedback and provide useful sentiment analysis reports.', '2026-11-13', 'Accepted'),
+(125, 251, 150000.00, 30, 'I can develop a Sinhala speech recognition system using machine learning techniques.', '2026-11-15', 'Accepted'),
+(126, 246, 110000.00, 22, 'I can create a personalised recommendation system for your online shopping platform.', '2026-11-17', 'Accepted'),
+(127, 252, 75000.00, 14, 'I can integrate an AI content generation assistant into your business workflow.', '2026-11-19', 'Accepted'),
+(128, 253, 135000.00, 28, 'I can train a machine learning model to analyse employee performance data.', '2026-11-21', 'Accepted'),
+(129, 254, 95000.00, 20, 'I can integrate an AI assistant into your travel booking website.', '2026-11-23', 'Accepted');
 
---Assignment Table Data Insertion
+
+-- Assignment Table Data Insertion
 
 INSERT INTO Assignment
 (ProposalID, AssignedDate, AssignmentStatus)
 VALUES
-(1, '2026-11-07', 'Completed'),
-(2, '2026-11-09', 'Completed'),
-(3, '2026-11-11', 'Completed'),
-(4, '2026-11-13', 'Completed'),
-(5, '2026-11-15', 'Completed'),
-(6, '2026-11-17', 'Completed'),
-(7, '2026-11-19', 'Completed'),
-(8, '2026-11-21', 'Completed'),
-(9, '2026-11-23', 'Completed'),
-(10, '2026-11-25', 'Completed');
+(120, '2026-11-07', 'Completed'),
+(121, '2026-11-09', 'Completed'),
+(122, '2026-11-11', 'Completed'),
+(123, '2026-11-13', 'Completed'),
+(124, '2026-11-15', 'Completed'),
+(125, '2026-11-17', 'Completed'),
+(126, '2026-11-19', 'Completed'),
+(127, '2026-11-21', 'Completed'),
+(128, '2026-11-23', 'Completed'),
+(129, '2026-11-25', 'Completed');
 
---Payment Table Data Insertion
+
+-- Payment Table Data Insertion
 
 INSERT INTO Payment
 (AssignmentID, Amount, PaymentDate, PaymentMethod, PaymentStatus, TransactionReference)
 VALUES
-(1, 100000.00, '2026-11-28', 'Bank Transfer', 'Paid', 'LNK-PAY-20261128-001'),
-(2, 70000.00, '2026-11-28', 'FriMi', 'Paid', 'LNK-PAY-20261128-002'),
-(3, 125000.00, '2026-11-29', 'Bank Transfer', 'Paid', 'LNK-PAY-20261129-003'),
-(4, 80000.00, '2026-11-29', 'eZ Cash', 'Paid', 'LNK-PAY-20261129-004'),
-(5, 65000.00, '2026-11-29', 'Bank Transfer', 'Paid', 'LNK-PAY-20261129-005'),
-(6, 150000.00, '2026-11-30', 'Bank Transfer', 'Paid', 'LNK-PAY-20261130-006'),
-(7, 110000.00, '2026-11-30', 'FriMi', 'Paid', 'LNK-PAY-20261130-007'),
-(8, 75000.00, '2026-11-30', 'eZ Cash', 'Paid', 'LNK-PAY-20261130-008'),
-(9, 135000.00, '2026-11-30', 'Bank Transfer', 'Paid', 'LNK-PAY-20261130-009'),
-(10, 95000.00, '2026-11-30', 'Bank Transfer', 'Paid', 'LNK-PAY-20261130-010');
+(120, 100000.00, '2026-11-28', 'Bank Transfer', 'Paid', 'LNK-PAY-20261128-001'),
+(121, 70000.00, '2026-11-28', 'FriMi', 'Paid', 'LNK-PAY-20261128-002'),
+(122, 125000.00, '2026-11-29', 'Bank Transfer', 'Paid', 'LNK-PAY-20261129-003'),
+(123, 80000.00, '2026-11-29', 'eZ Cash', 'Paid', 'LNK-PAY-20261129-004'),
+(124, 65000.00, '2026-11-29', 'Bank Transfer', 'Paid', 'LNK-PAY-20261129-005'),
+(125, 150000.00, '2026-11-30', 'Bank Transfer', 'Paid', 'LNK-PAY-20261130-006'),
+(126, 110000.00, '2026-11-30', 'FriMi', 'Paid', 'LNK-PAY-20261130-007'),
+(127, 75000.00, '2026-11-30', 'eZ Cash', 'Paid', 'LNK-PAY-20261130-008'),
+(128, 135000.00, '2026-11-30', 'Bank Transfer', 'Paid', 'LNK-PAY-20261130-009'),
+(129, 95000.00, '2026-11-30', 'Bank Transfer', 'Paid', 'LNK-PAY-20261130-010');
 
---Review Table Data Insertion
+
+-- Review Table Data Insertion
 
 INSERT INTO Review
 (AssignmentID, ReviewerType, Rating, Comment, ReviewDate)
 VALUES
-(1, 'Client', 5, 'The forecasting system worked well and provided useful sales predictions.', '2026-11-29'),
-(2, 'Client', 5, 'The chatbot was easy to use and answered student questions accurately.', '2026-11-29'),
-(3, 'Client', 4, 'The image recognition system met our requirements and performed well.', '2026-11-29'),
-(4, 'Client', 5, 'The invoice automation process saved our business a lot of time.', '2026-11-30'),
-(5, 'Client', 5, 'The feedback analysis report was detailed and very helpful.', '2026-11-30'),
-(6, 'Client', 4, 'The Sinhala speech recognition system was useful and well developed.', '2026-11-30'),
-(7, 'Client', 5, 'The recommendation system provided relevant product suggestions.', '2026-11-30'),
-(8, 'Client', 4, 'The AI content assistant was delivered successfully and worked as expected.', '2026-11-30'),
-(9, 'Client', 5, 'The employee performance model provided valuable insights.', '2026-11-30'),
-(10, 'Client', 5, 'The AI assistant integrated smoothly into our travel website.', '2026-11-30');
-
-
-UPDATE Project
-SET ProjectStatus = 'Completed';
+(120, 'Client', 5, 'The forecasting system worked well and provided useful sales predictions.', '2026-11-29'),
+(121, 'Client', 5, 'The chatbot was easy to use and answered student questions accurately.', '2026-11-29'),
+(122, 'Client', 4, 'The image recognition system met our requirements and performed well.', '2026-11-29'),
+(123, 'Client', 5, 'The invoice automation process saved our business a lot of time.', '2026-11-30'),
+(124, 'Client', 5, 'The feedback analysis report was detailed and very helpful.', '2026-11-30'),
+(125, 'Client', 4, 'The Sinhala speech recognition system was useful and well developed.', '2026-11-30'),
+(126, 'Client', 5, 'The recommendation system provided relevant product suggestions.', '2026-11-30'),
+(127, 'Client', 4, 'The AI content assistant was delivered successfully and worked as expected.', '2026-11-30'),
+(128, 'Client', 5, 'The employee performance model provided valuable insights.', '2026-11-30'),
+(129, 'Client', 5, 'The AI assistant integrated smoothly into our travel website.', '2026-11-30');
+GO
