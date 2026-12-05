@@ -14,7 +14,7 @@ Phone NVARCHAR(20) NOT NULL,
 Location NVARCHAR(100) NOT NULL,
 Bio NVARCHAR(600) NOT NULL,
 JoinDate DATE NOT NULL DEFAULT GETDATE(),
-AccountStatus NVARCHAR(20) NOT NULL DEFAULT'active'
+AccountStatus NVARCHAR(20) NOT NULL DEFAULT'Active'
 );
 
 -- Client Table Creation
@@ -27,7 +27,7 @@ Phone NVARCHAR(20) NOT NULL,
 OrganizationName NVARCHAR(150) NOT NULL,
 Location NVARCHAR(100) NOT NULL,
 JoinDate DATE NOT NULL DEFAULT GETDATE(),
-AccountStatus NVARCHAR(20) NOT NULL DEFAULT'active'
+AccountStatus NVARCHAR(20) NOT NULL DEFAULT'Active'
 );
 
 -- AISkill Table Creation
@@ -95,7 +95,7 @@ ProjectDescription NVARCHAR(1000) NOT NULL,
 Budget DECIMAL(12,2) NOT NULL,
 PostedDate DATE NOT NULL,
 Deadline DATE NOT NULL,
-ProjectStatus  NVARCHAR(30) NOT NULL DEFAULT'open',
+ProjectStatus  NVARCHAR(30) NOT NULL DEFAULT'Open',
 
 FOREIGN KEY (ClientID)
 REFERENCES Client(ClientID),
@@ -133,7 +133,7 @@ ProposedAmount DECIMAL(12,2) NOT NULL,
 EstimatedDays INT NOT NULL,
 ProposalMessage NVARCHAR(1000) NOT NULL,
 SubmissionDate DATE NOT NULL,
-ProposalStatus NVARCHAR(100) NOT NULL DEFAULT'pending',
+ProposalStatus NVARCHAR(100) NOT NULL DEFAULT'Pending',
 
 FOREIGN KEY (ProjectID)
 REFERENCES Project(ProjectID),
