@@ -1,3 +1,4 @@
+
 USE AI_FreelancingDB;
 GO
 
@@ -134,9 +135,9 @@ VALUES
 (348, 304, 'Invoice Processing Automation', 'Automate invoice data extraction and processing for a small business', 95000.00, '2026-11-07', '2026-12-25', 'In Progress'),
 (349, 305, 'Customer Feedback Analysis', 'Analyse customer reviews and identify positive and negative feedback', 75000.00, '2026-11-09', '2026-12-18', 'Completed'),
 (350, 306, 'Sinhala Speech Recognition', 'Develop a basic speech recognition system that supports Sinhala language', 180000.00, '2026-11-11', '2027-01-20', 'Completed'),
-(351, 307, 'Online Shopping Recommendations', 'Create a recommendation system for an online shopping platform', 130000.00, '2026-11-13', '2027-01-05', 'Open'),
+(351, 307, 'Online Shopping Recommendations', 'Create a recommendation system for an online shopping platform', 130000.00, '2026-11-13', '2027-01-05', 'In Progress'),
 (352, 303, 'Social Media Content Assistant', 'Develop an AI tool to generate content ideas for a property business', 90000.00, '2026-11-15', '2026-12-30', 'Cancelled'),
-(353, 308, 'Employee Performance Prediction', 'Build a machine learning model to analyse employee performance data', 160000.00, '2026-11-17', '2027-01-15', 'Open'),
+(353, 308, 'Employee Performance Prediction', 'Build a machine learning model to analyse employee performance data', 160000.00, '2026-11-17', '2027-01-15', 'In Progress'),
 (354, 309, 'AI Travel Website Integration', 'Integrate an AI assistant into a travel booking website', 110000.00, '2026-11-19', '2027-01-02', 'Completed');
 
 
@@ -178,9 +179,9 @@ VALUES
 (123, 250, 80000.00, 18, 'I can automate invoice processing and reduce manual data entry for your business.', '2026-11-11', 'Accepted'),
 (124, 249, 65000.00, 12, 'I can analyse customer feedback and provide useful sentiment analysis reports.', '2026-11-13', 'Accepted'),
 (125, 251, 150000.00, 30, 'I can develop a Sinhala speech recognition system using machine learning techniques.', '2026-11-15', 'Accepted'),
-(126, 246, 110000.00, 22, 'I can create a personalised recommendation system for your online shopping platform.', '2026-11-17', 'Pending'),
+(126, 246, 110000.00, 22, 'I can create a personalised recommendation system for your online shopping platform.', '2026-11-17', 'Accepted'),
 (127, 252, 75000.00, 14, 'I can integrate an AI content generation assistant into your business workflow.', '2026-11-19', 'Accepted'),
-(128, 253, 135000.00, 28, 'I can train a machine learning model to analyse employee performance data.', '2026-11-21', 'Pending'),
+(128, 253, 135000.00, 28, 'I can train a machine learning model to analyse employee performance data.', '2026-11-21', 'Accepted'),
 (129, 254, 95000.00, 20, 'I can integrate an AI assistant into your travel booking website.', '2026-11-23', 'Accepted');
 
 
@@ -196,7 +197,9 @@ VALUES
 (124, '2026-11-15', 'Completed'),
 (125, '2026-11-17', 'Completed'),
 (127, '2026-11-21', 'Cancelled'),
-(129, '2026-11-25', 'Completed');
+(129, '2026-11-25', 'Completed'),
+(126, '2026-11-27', 'In Progress'),
+(128, '2026-11-28', 'In Progress');
 
 
 -- Payment Table Data Insertion
@@ -211,7 +214,9 @@ VALUES
 (124, 65000.00, '2026-11-29', 'Bank Transfer', 'Paid', 'LNK-PAY-20261129-005'),
 (125, 150000.00, '2026-11-30', 'Bank Transfer', 'Paid', 'LNK-PAY-20261130-006'),
 (126, 75000.00, '2026-11-28', 'Bank Transfer', 'Refunded', 'LNK-PAY-20261128-008'),
-(127, 95000.00, '2026-11-30', 'Bank Transfer', 'Paid', 'LNK-PAY-20261130-010');
+(127, 95000.00, '2026-11-30', 'Bank Transfer', 'Paid', 'LNK-PAY-20261130-010'),
+(128, 110000.00, NULL, NULL, 'Pending', NULL),
+(129, 135000.00, NULL, NULL, 'Pending', NULL);
 
 
 -- Review Table Data Insertion
