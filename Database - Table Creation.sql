@@ -51,7 +51,7 @@ FOREIGN KEY (FreelancerID)
 REFERENCES Freelancer(FreelancerID),
 
 FOREIGN KEY (SkillID)
-REFERENCES AISkill(SKillID),
+REFERENCES AISkill(SkillID),
 
 UNIQUE (FreelancerID, SkillID),
 CHECK (ExperienceYears >= 0)
