@@ -1,0 +1,3 @@
+*.html linguist-detectable=true
+*.php linguist-detectable=true
+*.css linguist-detectable=true
