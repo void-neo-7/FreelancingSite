@@ -196,10 +196,11 @@ VALUES
 (123, '2026-11-13', 'In Progress'),
 (124, '2026-11-15', 'Completed'),
 (125, '2026-11-17', 'Completed'),
-(127, '2026-11-21', 'Cancelled'),
-(129, '2026-11-25', 'Completed'),
 (126, '2026-11-27', 'In Progress'),
-(128, '2026-11-28', 'In Progress');
+(127, '2026-11-21', 'Cancelled'),
+(128, '2026-11-28', 'In Progress'),
+(129, '2026-11-25', 'Completed');
+
 
 
 -- Payment Table Data Insertion
@@ -213,10 +214,10 @@ VALUES
 (123, 80000.00, NULL, NULL, 'Pending', NULL),
 (124, 65000.00, '2026-11-29', 'Bank Transfer', 'Paid', 'LNK-PAY-20261129-005'),
 (125, 150000.00, '2026-11-30', 'Bank Transfer', 'Paid', 'LNK-PAY-20261130-006'),
-(126, 75000.00, '2026-11-28', 'Bank Transfer', 'Refunded', 'LNK-PAY-20261128-008'),
-(127, 95000.00, '2026-11-30', 'Bank Transfer', 'Paid', 'LNK-PAY-20261130-010'),
-(128, 110000.00, NULL, NULL, 'Pending', NULL),
-(129, 135000.00, NULL, NULL, 'Pending', NULL);
+(126, 110000.00, NULL, NULL, 'Pending', NULL),
+(127, 75000.00, '2026-11-28', 'Bank Transfer', 'Refunded', 'LNK-PAY-20261128-008'),
+(128, 135000.00, NULL, NULL, 'Pending', NULL),
+(129, 95000.00, '2026-11-30', 'Bank Transfer', 'Paid', 'LNK-PAY-20261130-010');
 
 
 -- Review Table Data Insertion
@@ -236,6 +237,6 @@ VALUES
 (125, 'Client', 4, 'The Sinhala speech recognition system was useful and well developed.', '2026-11-30'),
 (125, 'Freelancer', 5, 'The client was cooperative and provided the necessary project information.', '2026-11-30'),
 
-(127, 'Client', 5, 'The AI assistant integrated smoothly into our travel website.', '2026-11-30'),
-(127, 'Freelancer', 4, 'The project requirements were clear and communication was positive.', '2026-11-30');
+(129, 'Client', 5, 'The AI assistant integrated smoothly into our travel website.', '2026-11-30'),
+(129, 'Freelancer', 4, 'The project requirements were clear and communication was positive.', '2026-11-30');
 GO
